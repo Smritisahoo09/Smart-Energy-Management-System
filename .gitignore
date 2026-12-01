@@ -1,0 +1,25 @@
+
+# Python virtual environments
+.venv/
+.venv-1/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and local database
+.env
+.streamlit/secrets.toml
+*.db
+
+# Large trained model
+results/*.joblib
+
+# Large cleaned dataset (can be regenerated)
+data/iiit_delhi/academic_building_cleaned.csv
+
+# Original raw dataset CSV files
+energy_dataset/energy_dataset/*.csv
+.DS_Store
+__MACOSX/
+._*
